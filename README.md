@@ -8,19 +8,33 @@ I build business websites end to end, from the customer-facing site to the backe
 
 ## Website case studies
 
+I was the sole full-stack developer on these projects, building each public website, backend, and admin panel.
+
+### [Dhaka Fares](https://dhakafares.com/) · Travel agency
+
+A Bengali-language travel site that brings flight search, tour packages, and visa information into one place. The public site includes a travel search widget and dedicated pages for travel services.
+
+### [Thai Exchange Guide](https://thaiexchangeguide.com/) · Currency comparison
+
+A Thailand travel utility that helps visitors compare exchange shops and Thai baht rates. The site organizes rate comparisons, a reference rate board, and currency charts into a single experience.
+
 ### [Sanavee](https://sanavee.com/) · E-commerce storefront
 
-A Bengali-language storefront for skincare, haircare, and wellness products in Bangladesh. The public site includes product browsing, cash-on-delivery shopping, and order tracking.
+A Bengali-language storefront for skincare, haircare, and wellness products, with product browsing, cash-on-delivery shopping, and order tracking. The site footer credits SK IT SOLUTIONS.
 
-**My role:** Sole full-stack developer, working through SK IT SOLUTIONS. I built the storefront, backend, and admin panel. The site footer credits SK IT SOLUTIONS.
+### [Halcyon BD](https://halcyonbd.com/) · Multi-category store
+
+A catalog storefront with category browsing, a shopping cart, campaigns, and order tracking.
+
+### [Nova Gadget BD](https://novagadgetbd.com/) · Product campaign page
+
+A Bengali-language landing page for a compact portable washing machine, with product details, benefits, and offer information arranged around a single product.
 
 ### [Norom Choya](https://noromchoya.com/) · Product landing page
 
-A Bengali-language product page for a memory-foam pillow. It presents the product, explains what makes it different, and gives shoppers a way to order directly.
+A Bengali-language product page for a memory-foam pillow, with product explanations and a direct ordering flow.
 
-**My role:** Sole full-stack developer. I built the frontend, backend, and admin panel.
-
-These case studies link to the public sites; they do not include source code or private admin access.
+These case studies link to the public sites. Source code and admin access are not included.
 
 ## Public code samples
 
