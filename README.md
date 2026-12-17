@@ -1,10 +1,28 @@
 ![THE SK — Websites built for business in Bangladesh](./banner.svg)
 
-# Hi, I’m SK
+# Badol SK
 
-I build React websites for businesses in Bangladesh, from e-commerce storefronts and agency websites to payment and automation integrations. I’ve delivered 12+ client projects. The repos below are public examples; client-owned source code stays with its owners.
+**Full-stack web developer and founder of [SK IT SOLUTIONS](https://elite.skitsolutionsbd.com/).**
 
-## Selected work
+I build business websites end to end, from the customer-facing site to the backend and admin panel. I’ve delivered 12+ client projects across e-commerce, agency websites, and integrations.
+
+## Website case studies
+
+### [Sanavee](https://sanavee.com/) · E-commerce storefront
+
+A Bengali-language storefront for skincare, haircare, and wellness products in Bangladesh. The public site includes product browsing, cash-on-delivery shopping, and order tracking.
+
+**My role:** Sole full-stack developer, working through SK IT SOLUTIONS. I built the storefront, backend, and admin panel. The site footer credits SK IT SOLUTIONS.
+
+### [Norom Choya](https://noromchoya.com/) · Product landing page
+
+A Bengali-language product page for a memory-foam pillow. It presents the product, explains what makes it different, and gives shoppers a way to order directly.
+
+**My role:** Sole full-stack developer. I built the frontend, backend, and admin panel.
+
+These case studies link to the public sites; they do not include source code or private admin access.
+
+## Public code samples
 
 | Project | What it shows |
 | --- | --- |
