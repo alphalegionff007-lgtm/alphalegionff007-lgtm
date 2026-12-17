@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">THE SK | Websites for businesses in Bangladesh</title>
+  <desc id="desc">White editorial banner with a blue schematic showing a website, payments and integrations.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2eaf5" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="348" rx="23" fill="#fff" stroke="#dbe3ee" stroke-width="2"/>
+  <path d="M 736 28 H 1156 Q 1172 28 1172 44 V 306 Q 1172 322 1156 322 H 736 Z" fill="#f7faff"/>
+  <path d="M 736 28 H 1156 Q 1172 28 1172 44 V 306 Q 1172 322 1156 322 H 736 Z" fill="url(#grid)"/>
+  <path d="M736 28v294" stroke="#dbe3ee"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <circle cx="67" cy="72" r="5" fill="#1d4ed8"/>
+    <text x="85" y="78" fill="#1d4ed8" font-size="17" font-weight="700" letter-spacing="2">WEB DEVELOPMENT  /  BANGLADESH</text>
+    <text x="59" y="170" fill="#111827" font-size="91" font-weight="800" letter-spacing="-6">THE SK</text>
+    <text x="65" y="226" fill="#263449" font-size="30" font-weight="600">Websites built for business.</text>
+    <path d="M65 258h600" stroke="#dbe3ee"/>
+    <text x="65" y="295" fill="#475569" font-size="20">E-commerce · Agency sites · Payment integrations</text>
+    <g fill="#fff" stroke="#b8ccec" stroke-width="2">
+      <rect x="806" y="85" width="304" height="112" rx="16"/>
+      <rect x="806" y="234" width="143" height="50" rx="12"/>
+      <rect x="968" y="234" width="142" height="50" rx="12"/>
+    </g>
+    <path d="M806 113h304 M958 198v19m-80 17v-17h161v17" fill="none" stroke="#8aa8d9" stroke-width="2"/>
+    <g fill="#7492c5"><circle cx="826" cy="99" r="3"/><circle cx="837" cy="99" r="3"/><circle cx="848" cy="99" r="3"/></g>
+    <rect x="828" y="140" width="31" height="31" rx="7" fill="#e7efff"/>
+    <path d="m838 149-5 6 5 6m11-12 5 6-5 6" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/>
+    <text x="870" y="160" fill="#173564" font-size="19" font-weight="700">React website</text>
+    <g fill="#1e3f75" font-size="15" font-weight="650" text-anchor="middle">
+      <text x="877" y="264">Payments</text>
+      <text x="1039" y="264">Integrations</text>
+    </g>
+  </g>
+</svg>
