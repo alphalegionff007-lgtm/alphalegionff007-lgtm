@@ -6,7 +6,15 @@
 
 I build business websites end to end, from the customer-facing site to the backend and admin panel. I’ve delivered 12+ client projects across e-commerce, agency websites, and integrations.
 
-[Website case studies](#website-case-studies) · [Engineering notes](./ENGINEERING.md) · [Public code samples](#public-code-samples) · [Agency website](https://elite.skitsolutionsbd.com/)
+[Featured project](#featured-engineering-project) · [Website case studies](#website-case-studies) · [Engineering notes](./ENGINEERING.md) · [Public code samples](#public-code-samples) · [Agency website](https://elite.skitsolutionsbd.com/)
+
+## Featured engineering project
+
+### [OrderDesk BD](https://github.com/alphalegionff007-lgtm/orderdesk-bd) · End-to-end order fulfillment demo
+
+A runnable dashboard for processing synthetic Bangladesh e-commerce orders. The UI filters and advances orders; the Node.js API enforces the transition rules. Start locally with `npm start` and run the tests with `npm test`. No credentials or dependency installation required.
+
+[Browse the source and setup guide](https://github.com/alphalegionff007-lgtm/orderdesk-bd) · [See the passing CI run](https://github.com/alphalegionff007-lgtm/orderdesk-bd/actions/runs/50104488019)
 
 ## Website case studies
 
