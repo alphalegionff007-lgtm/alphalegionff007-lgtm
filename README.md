@@ -6,6 +6,8 @@
 
 I build business websites end to end, from the customer-facing site to the backend and admin panel. I’ve delivered 12+ client projects across e-commerce, agency websites, and integrations.
 
+[Website case studies](#website-case-studies) · [Engineering notes](./ENGINEERING.md) · [Public code samples](#public-code-samples) · [Agency website](https://elite.skitsolutionsbd.com/)
+
 ## Website case studies
 
 I was the sole full-stack developer on these projects, building each public website, backend, and admin panel.
@@ -41,7 +43,7 @@ These case studies link to the public sites. Source code and admin access are no
 | Project | What it shows |
 | --- | --- |
 | [Leather Goods Storefront](https://github.com/alphalegionff007-lgtm/work) | A TypeScript and Vite storefront prototype for a leather goods brand. |
-| [PaySync](https://github.com/alphalegionff007-lgtm/paysync) | A Kotlin Android project for mobile payment verification workflows. |
+| [PaySync](https://github.com/alphalegionff007-lgtm/paysync) | Kotlin Android project. See the [build instructions](https://github.com/alphalegionff007-lgtm/paysync#build-an-apk) and [successful APK build](https://github.com/alphalegionff007-lgtm/paysync/actions/runs/50098692651). |
 | [Gym Website Project](https://github.com/alphalegionff007-lgtm/BADOL-SK007) | A TypeScript and Vite web project scaffolded with Google AI Studio. |
 
 ## What I build
