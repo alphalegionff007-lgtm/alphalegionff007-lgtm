@@ -1,22 +1,49 @@
-![THE SK — Websites built for business in Bangladesh](./banner.svg)
+<p align="center">
+  <img src="./studio-hero.svg" width="100%" alt="Badol SK, full-stack web developer and founder of SK IT SOLUTIONS" />
+</p>
 
-# Badol SK
+<p align="center">
+  <a href="https://elite.skitsolutionsbd.com/"><img src="./studio-portfolio.svg" alt="Agency portfolio" /></a>
+  <a href="https://github.com/alphalegionff007-lgtm/orderdesk-bd"><img src="./studio-orderdesk.svg" alt="OrderDesk BD" /></a>
+  <a href="./ENGINEERING.md"><img src="./studio-notes.svg" alt="Engineering notes" /></a>
+</p>
 
-**Full-stack web developer and founder of [SK IT SOLUTIONS](https://elite.skitsolutionsbd.com/).**
+## ◈ About me
 
-I build business websites end to end, from the customer-facing site to the backend and admin panel. I’ve delivered 12+ client projects across e-commerce, agency websites, and integrations.
+I’m **Badol SK**, a Bangladeshi full-stack developer and founder of **SK IT SOLUTIONS**. I’ve delivered 12+ client projects, building the storefront or public site, backend, and admin panel. My work spans commerce, travel, and business websites.
 
-[Featured project](#featured-engineering-project) · [Website case studies](#website-case-studies) · [Engineering notes](./ENGINEERING.md) · [Public code samples](#public-code-samples) · [Agency website](https://elite.skitsolutionsbd.com/)
+**[Flagship project](#-featured-engineering-project)** · **[Client work](#-website-case-studies)** · **[Development stack](#-development-stack)**
 
-## Featured engineering project
+<details>
+<summary><strong>Developer workspace</strong></summary>
+
+```js
+const badol = {
+  focus: ["Commerce", "Travel", "Business websites"],
+  frontend: ["React", "Tailwind CSS"],
+  backend: ["Cloudflare Pages Functions", "Turso"],
+  media: "Cloudflare R2",
+  flagship: "OrderDesk BD"
+};
+```
+
+[How I design, ship and verify web projects](./ENGINEERING.md)
+
+</details>
+
+---
+
+## ◈ Featured engineering project
 
 ### [OrderDesk BD](https://github.com/alphalegionff007-lgtm/orderdesk-bd) · End-to-end order fulfillment demo
+
+[![OrderDesk automated tests](https://github.com/alphalegionff007-lgtm/orderdesk-bd/actions/workflows/ci.yml/badge.svg)](https://github.com/alphalegionff007-lgtm/orderdesk-bd/actions/workflows/ci.yml)
 
 A runnable dashboard for processing synthetic Bangladesh e-commerce orders. The UI filters and advances orders; the Node.js API enforces the transition rules. Start locally with `npm start` and run the tests with `npm test`. No credentials or dependency installation required.
 
 [Browse the source and setup guide](https://github.com/alphalegionff007-lgtm/orderdesk-bd) · [See the passing CI run](https://github.com/alphalegionff007-lgtm/orderdesk-bd/actions/runs/50104488019)
 
-## Website case studies
+## ◈ Website case studies
 
 I was the sole full-stack developer on these projects, building each public website, backend, and admin panel.
 
@@ -46,7 +73,7 @@ A Bengali-language product page for a memory-foam pillow, with product explanati
 
 These case studies link to the public sites. Source code and admin access are not included.
 
-## Public code samples
+## ◈ Public code samples
 
 | Project | What it shows |
 | --- | --- |
@@ -54,13 +81,13 @@ These case studies link to the public sites. Source code and admin access are no
 | [PaySync](https://github.com/alphalegionff007-lgtm/paysync) | Kotlin Android project. See the [build instructions](https://github.com/alphalegionff007-lgtm/paysync#build-an-apk) and [successful APK build](https://github.com/alphalegionff007-lgtm/paysync/actions/runs/50098692651). |
 | [Gym Website Project](https://github.com/alphalegionff007-lgtm/BADOL-SK007) | A TypeScript and Vite web project scaffolded with Google AI Studio. |
 
-## What I build
+## ◈ What I build
 
 - **Business websites:** E-commerce, agency and travel sites, and portfolios.
 - **Checkout and integrations:** UddoktaPay, APS, SSLCommerz, tracking pixels, Telegram, and email.
 - **Search readiness:** Crawlable HTML for key pages, so search engines can read content without relying entirely on client-side JavaScript.
 
-## How I build
+## ◈ Development stack
 
 | Stage | Tools |
 | --- | --- |
@@ -68,3 +95,13 @@ These case studies link to the public sites. Source code and admin access are no
 | Frontend | React · Tailwind CSS |
 | Hosting and server-side logic | Cloudflare Pages · Pages Functions |
 | Data and images | Turso · Cloudflare R2 |
+
+---
+
+## ◈ GitHub activity
+
+[Browse my repositories](https://github.com/alphalegionff007-lgtm?tab=repositories) · [See GitHub contribution activity](https://github.com/alphalegionff007-lgtm#js-contribution-activity)
+
+## ◈ Let’s build
+
+Need a storefront, travel website, or an admin panel tailored to how your business works? [Visit SK IT SOLUTIONS](https://elite.skitsolutionsbd.com/) to see more work and get in touch.

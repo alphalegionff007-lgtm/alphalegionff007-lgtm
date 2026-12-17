@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title">
+<title id="title">Badol SK | Full-stack web development in Bangladesh</title>
+<defs>
+ <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#070c1d"/><stop offset=".55" stop-color="#12223b"/><stop offset="1" stop-color="#291848"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#53ead6"/><stop offset="1" stop-color="#ad91ff"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" fill="none" stroke="#a5c4ff" stroke-opacity=".11"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="348" rx="25" fill="url(#base)" stroke="#495774" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="346" rx="24" fill="url(#grid)"/>
+<path d="M2 289C249 356 430 304 610 284S945 236 1198 299V324Q1198 348 1174 348H26Q2 348 2 324Z" fill="#10132a" fill-opacity=".85"/>
+<path d="M2 289C249 356 430 304 610 284S945 236 1198 299" fill="none" stroke="url(#line)" stroke-opacity=".66" stroke-width="2"/>
+<g font-family="system-ui, Segoe UI, sans-serif">
+ <text x="69" y="76" fill="#79efd9" font-size="24" font-weight="700" letter-spacing="2">SK IT SOLUTIONS</text>
+ <text x="62" y="179" fill="#f6f9ff" font-size="100" font-weight="800" letter-spacing="-5">BADOL SK</text>
+ <text x="70" y="235" fill="#dce6f7" font-size="31" font-weight="550">Full-stack web development</text>
+ <text x="70" y="309" fill="#aebbd8" font-size="18" font-weight="650" letter-spacing="1">BANGLADESH  /  WEB SYSTEMS &amp; COMMERCE</text>
+</g>
+<g transform="translate(805 89)">
+ <rect width="308" height="147" rx="14" fill="#0a1125" stroke="#546591" stroke-width="2"/>
+ <path d="M0 33h308" stroke="#384764"/>
+ <g fill="#82eadb"><circle cx="16" cy="17" r="3"/><circle cx="28" cy="17" r="3"/><circle cx="40" cy="17" r="3"/></g>
+ <g font-family="ui-monospace, monospace" font-size="17" font-weight="600">
+   <text x="20" y="62" fill="#70ead5">&gt; react / tailwind</text>
+   <text x="20" y="92" fill="#d4c4ff">&gt; pages / functions</text>
+   <text x="20" y="121" fill="#b7c5e3">&gt; turso / r2</text>
+ </g>
+</g>
+</svg>
