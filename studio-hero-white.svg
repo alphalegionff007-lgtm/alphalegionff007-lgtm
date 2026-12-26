@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Badol SK, full-stack web developer and founder of SK IT SOLUTIONS">
+  <rect width="1200" height="520" fill="#faf9f6"/>
+  <text x="70" y="66" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#a9823f">SK</text>
+  <text x="122" y="66" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#111111">IT SOLUTIONS</text>
+  <text x="1130" y="66" text-anchor="end" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#6b7280">DHAKA · BANGLADESH</text>
+  <line x1="70" y1="92" x2="1130" y2="92" stroke="#e5e0d5"/>
+  <circle cx="600" cy="176" r="62" fill="#ffffff" stroke="#a9823f" stroke-width="2"/>
+  <circle cx="600" cy="176" r="50" fill="none" stroke="#d8c7a0"/>
+  <text x="600" y="194" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#85632a">SK</text>
+  <text x="600" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#6b7280">EST. DHAKA</text>
+  <text x="600" y="326" text-anchor="middle" font-family="Georgia,serif" font-size="74" font-weight="700" letter-spacing="2" fill="#111111">BADOL SK</text>
+  <text x="600" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5" fill="#a9823f">FULL-STACK WEB DEVELOPER</text>
+  <line x1="470" y1="392" x2="730" y2="392" stroke="#a9823f" stroke-width="2"/>
+  <text x="600" y="432" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#4b5563">Storefronts, travel platforms and admin dashboards — crafted from first</text>
+  <text x="600" y="462" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#4b5563">impression to checkout, backend and beyond.</text>
+</svg>
